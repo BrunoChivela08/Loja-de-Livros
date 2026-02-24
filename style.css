@@ -1,0 +1,289 @@
+:root{
+    --base:#FFF8E1;         /* 60% fundo */
+    --primary:#4A148C;      /* 30% estrutura */
+    --cta:#FF9800;          /* 10% ação */
+    --highlight:#FBC02D;    /* destaque */
+    --dark-text:#2E2E2E;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background-color:var(--base);
+    color:var(--dark-text);
+}
+
+/* HEADER FIXO */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background-color:var(--primary);
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav a:hover{
+    color:var(--highlight);
+}
+
+.btn-nav{
+    background-color:var(--cta);
+    padding:8px 14px;
+    border-radius:6px;
+}
+
+/* HERO */
+.hero{
+    padding:140px 60px 120px; /* Ajuste de margin-top por header fixo */
+    text-align:center;
+    background:linear-gradient(135deg,var(--primary),#6A1B9A);
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.btn-primary{
+    display:inline-block;
+    background-color:var(--cta);
+    padding:14px 30px;
+    border-radius:6px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+    margin-top:20px;
+}
+
+.btn-primary:hover{
+    background-color:#E65100;
+}
+
+/* SECTION */
+.section{
+    padding:80px 60px;
+}
+
+.section h2{
+    margin-bottom:40px;
+    font-size:30px;
+    color:var(--primary);
+}
+
+/* CATEGORIES */
+.categories-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.category-card{
+    background-color:var(--primary);
+    color:white;
+    padding:40px;
+    text-align:center;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.category-card:hover{
+    background-color:var(--cta);
+    transform:translateY(-5px);
+}
+
+/* BOOKS */
+.books-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.book-card{
+    background-color:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.book-card:hover{
+    transform:translateY(-8px);
+}
+
+/*
+.book-image{
+    height:200px;
+    margin-bottom:20px;
+    border-radius:8px;
+}
+    */
+
+.price{
+    font-weight:bold;
+    margin:10px 0;
+    color:var(--primary);
+}
+
+.book-card button{
+    padding:12px 20px;
+    border:none;
+    background-color:var(--cta);
+    color:white;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.book-card button:hover{
+    background-color:#E65100;
+}
+
+/* PROMOÇÃO */
+.promo{
+    margin:60px 0;
+    padding:80px 40px;
+    background-color:var(--primary);
+    text-align:center;
+    color:white;
+    border-radius:12px;
+}
+
+.promo-content{
+    max-width:700px;
+    margin:auto;
+}
+
+.promo h2{
+    color:var(--highlight);
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.promo p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.btn-secondary{
+    background-color:var(--cta);
+    padding:14px 30px;
+    border-radius:6px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-secondary:hover{
+    background-color:#E65100;
+}
+
+/* CONTACTO EM DUAS COLUNAS */
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-top:40px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:14px;
+    border-radius:8px;
+    border:2px solid var(--primary);
+}
+
+.contact-form button{
+    padding:14px;
+    background-color:var(--cta);
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background-color:#E65100;
+}
+
+/* CONTACT INFO PROFISSIONAL */
+.contact-info{
+    background-color:white;       
+    color:var(--dark-text);       
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    transition:0.3s;
+}
+
+.contact-info:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+
+.contact-info h3{
+    color:var(--primary);
+    font-size:24px;
+    margin-bottom:15px;
+    border-bottom:2px solid var(--cta); /* Linha destaque */
+    padding-bottom:5px;
+}
+
+.contact-info strong{
+    color:var(--primary);
+}
+
+/* FOOTER */
+.footer{
+    background-color:var(--primary);
+    color:white;
+    padding:40px 60px;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+}
+
+.footer a{
+    color:var(--highlight);
+    text-decoration:none;
+    margin-left:15px;
+}
